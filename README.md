@@ -5,9 +5,7 @@
   <img src="./assets/header-light.svg" alt="Sebastián Hernández, Desarrollador de Software Junior. Backend Java e IA aplicada con Python. Buenos Aires." width="100%">
 </picture>
 
-<br><br>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-19e6a1?style=for-the-badge&logo=githubpages&logoColor=black)](https://sebastianhernandezdev.github.io/Portafolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00825a?style=for-the-badge)](https://sebastianhernandezdev.github.io/Portafolio/)
 [![CV](https://img.shields.io/badge/CV-4da3ff?style=for-the-badge&logo=googledrive&logoColor=black)](https://drive.google.com/file/d/1BK8WNJN6CDipGsw7NvFm1BP3yZdrUt7z/view)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sebastian-david-hernandez-perez-dev/)
 [![Email](https://img.shields.io/badge/Email-a77bff?style=for-the-badge&logo=gmail&logoColor=black)](mailto:ssshernandezperez@gmail.com)
@@ -20,7 +18,7 @@ Soy desarrollador de software junior en Buenos Aires. Construyo **APIs REST con 
 
 - **Busco** mi primera oportunidad en desarrollo: presencial, híbrida o remota.
 - **Estudio** Ingeniería en Informática en la UBA (CBC en curso).
-- **Trabajo hoy en** AI Workflow Automation, un backend en Python para automatizar la carga de datos.
+- **Desarrollo hoy** AI Workflow Automation, un backend en Python para automatizar la carga de datos.
 
 ## Proyectos
 
