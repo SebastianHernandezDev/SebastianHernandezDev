@@ -1,240 +1,99 @@
-
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0B1120,50:111827,100:00F7FF&text=Sebastian%20Hernandez&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Java%20Developer%20•%20Spring%20Boot%20Engineer&descAlignY=56&descSize=18"/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1200&color=00F7FF&center=true&vCenter=true&width=900&lines=Backend+Java+Developer;Spring+Boot+Engineer;REST+API+Developer;Building+Scalable+Backend+Systems;Docker+%7C+PostgreSQL+%7C+JWT+Authentication)](https://git.io/typing-svg)
-
-<p align="center">
-Backend developer focused on building scalable, secure, and modern backend systems using Java and Spring Boot.
-</p>
-
-<p align="center">
-<a href="https://www.linkedin.com/in/sebastian-david-hernandez-perez-dev/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://sebastianhernandezdev.github.io/Portafolio/">
-<img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=firefox-browser&logoColor=white"/>
-</a>
-
-<a href="mailto:ssshernandezperez@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>
-
-</div>
-
----
-
-# 💫 About Me
-
-```java
-public class SebastianHernandez {
-
-    private final String role = "Backend Java Developer";
-
-    private final String[] specialties = {
-        "REST APIs",
-        "Spring Boot",
-        "Authentication Systems",
-        "Backend Architecture",
-        "Database Design"
-    };
-
-    private final String[] technologies = {
-        "Java",
-        "Spring Boot",
-        "PostgreSQL",
-        "MySQL",
-        "Docker",
-        "JWT",
-        "Git",
-        "JavaScript",
-        "Bootstrap"
-    };
-
-    public void currentFocus() {
-        System.out.println("Building scalable backend applications");
-    }
-}
-```
-
-I’m a backend developer passionate about designing secure, scalable, and maintainable applications using modern Java technologies.
-
-I enjoy working on backend architecture, authentication systems, API development, and database-driven applications.
-
-Currently improving my skills in:
-- Spring Security
-- Docker & Containerization
-- CI/CD Pipelines
-- Cloud Deployment
-- Clean Architecture
-- Scalable System Design
-
----
-
-# ⚡ Tech Stack
-
 <div align="center">
 
-## Backend Development
-<img src="https://skillicons.dev/icons?i=java,spring,maven,nodejs" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" alt="Sebastián Hernández, Desarrollador de Software Junior. Backend Java e IA aplicada con Python. Buenos Aires." width="100%">
+</picture>
 
-## Frontend Development
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" />
+<br><br>
 
-## Database Technologies
-<img src="https://skillicons.dev/icons?i=postgres,mysql" />
-
-## Tools & Workflow
-<img src="https://skillicons.dev/icons?i=docker,git,github,postman,vscode,idea,figma" />
+[![Portfolio](https://img.shields.io/badge/Portfolio-19e6a1?style=for-the-badge&logo=githubpages&logoColor=black)](https://sebastianhernandezdev.github.io/Portafolio/)
+[![CV](https://img.shields.io/badge/CV-4da3ff?style=for-the-badge&logo=googledrive&logoColor=black)](https://drive.google.com/file/d/1BK8WNJN6CDipGsw7NvFm1BP3yZdrUt7z/view)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sebastian-david-hernandez-perez-dev/)
+[![Email](https://img.shields.io/badge/Email-a77bff?style=for-the-badge&logo=gmail&logoColor=black)](mailto:ssshernandezperez@gmail.com)
 
 </div>
 
----
+## Sobre mí
 
-# 🚀 Featured Projects
+Soy desarrollador de software junior en Buenos Aires. Construyo **APIs REST con Java y Spring Boot** seguras, probadas y listas para desplegar, y estoy sumando **Python e inteligencia artificial** a mi perfil.
 
-## 🛒 Verdeo API
+- **Busco** mi primera oportunidad en desarrollo: presencial, híbrida o remota.
+- **Estudio** Ingeniería en Informática en la UBA (CBC en curso).
+- **Trabajo hoy en** AI Workflow Automation, un backend en Python para automatizar la carga de datos.
 
-Enterprise-style e-commerce backend application built with Spring Boot and PostgreSQL.
+## Proyectos
 
-### Features
-- JWT Authentication
-- Refresh Token System
-- Role-based Authorization
-- Shopping Cart Module
-- Product Management
-- Secure REST APIs
-- PostgreSQL Integration
-- Dockerized Environment
+### La Cafetalera | E-commerce full stack
 
-### Tech Stack
-`Java` `Spring Boot` `PostgreSQL` `JWT` `Docker`
+<a href="https://lacafetalera.vercel.app/"><img src="./assets/lacafetalera.jpg" alt="Captura de la tienda La Cafetalera" width="100%"></a>
 
-### Architecture
-```txt
-Client → REST API → Service Layer → PostgreSQL Database
+Tienda de café de origen creada por un **equipo de cinco personas con Scrum**. Lideré el aporte al frontend y, después del bootcamp, reestructuré el backend.
+
+```mermaid
+flowchart LR
+    U([Cliente]) --> F[Frontend<br/>JavaScript + Bootstrap]
+    F -->|JWT| S[Spring Security]
+    S --> A[API REST<br/>Spring Boot 3]
+    A -->|Compra transaccional| D[(MySQL / PostgreSQL)]
 ```
 
----
+- **Seguridad:** login con JWT, roles y contraseñas con BCrypt.
+- **Consistencia:** bloqueo pesimista para evitar la sobreventa en compras simultáneas.
+- **Calidad:** pruebas de integración, CI con GitHub Actions e imagen Docker.
 
-## 📅 Event Management Platform
+[![Demo](https://img.shields.io/badge/Ver_demo-19e6a1?style=flat-square&logo=vercel&logoColor=black)](https://lacafetalera.vercel.app/)
+[![Swagger](https://img.shields.io/badge/Probar_API-85EA2D?style=flat-square&logo=swagger&logoColor=black)](https://lacafetalera-api.onrender.com/swagger-ui.html)
+[![Backend](https://img.shields.io/badge/Backend-24292f?style=flat-square&logo=github)](https://github.com/SebastianHernandezDev/LaCafetaleraBackend)
+[![Frontend](https://img.shields.io/badge/Frontend-24292f?style=flat-square&logo=github)](https://github.com/SebastianHernandezDev/LaCafetalera)
 
-Backend-focused event management system inspired by real-world event workflows.
+> La API usa un plan gratuito: la primera carga puede tardar uno o dos minutos.
 
-### Features
-- Event Scheduling
-- Guest Management
-- Real-time Updates
-- Notification System
-- User Authentication
-- Secure API Architecture
+### AI Workflow Automation | Python e IA, en curso
 
-### Tech Stack
-`Java` `Spring Boot` `MySQL` `Bootstrap`
+Backend que recibe documentos PDF y mensajes, los procesa en segundo plano y guarda datos estructurados en PostgreSQL. Lo desarrollo con Claude Code como asistente de programación.
 
+```mermaid
+flowchart LR
+    I([PDF o mensaje]) --> A[API<br/>FastAPI]
+    A --> Q[(Cola en<br/>PostgreSQL)]
+    Q --> W[Worker<br/>Python]
+    W -.-> L[Modelo de lenguaje<br/>próxima etapa]
+    L -.-> R[(Datos<br/>estructurados)]
+```
 
+- [x] Modelo de datos y migraciones
+- [x] Tipado estricto, análisis de código y CI
+- [x] API REST con FastAPI
+- [x] Worker con reintentos y cola de trabajos
+- [ ] Integración con un modelo de lenguaje (hoy la extracción es simulada)
+- [ ] Esquemas y validación de datos
+- [ ] Docker completo
 
----
+## Tecnologías
 
-## 🔐 Authentication System
+| Área | Herramientas |
+|---|---|
+| **Backend** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-24292f?style=flat-square&logo=jsonwebtokens) ![Hibernate](https://img.shields.io/badge/JPA_/_Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white) |
+| **Datos** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Calidad y entrega** | ![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) |
+| **Frontend** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) |
+| **Aprendiendo ahora** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) |
 
-Modern authentication and authorization backend system using Spring Security and JWT.
+## Formación
 
-### Features
-- Login & Registration
-- JWT Authentication
-- Refresh Tokens
-- Password Encryption
-- Role Permissions
-- Protected Routes
+| Estudio | Institución | Fecha |
+|---|---|---|
+| Ingeniería en Informática | Universidad de Buenos Aires (CBC) | En curso |
+| Bootcamp Full Stack Java | Generation Colombia | Sep 2025 |
+| Técnico en Sistemas | Formación vinculada al SENA | Dic 2022 |
+| Fundamentos de Programación, módulo 1 | Misión TIC 2022, MinTIC y Universidad Tecnológica de Pereira | Dic 2021 |
 
-### Tech Stack
-`Spring Security` `JWT` `PostgreSQL`
-
-
-
----
-
-# 📊 GitHub Analytics
-
+**Idiomas:** español nativo, inglés A2 en mejora continua.
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=SebastianHernandezDev&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF"/>
-
-<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=SebastianHernandezDev&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
 <br>
 
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SebastianHernandezDev&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00F7FF&line=00F7FF&point=FFFFFF"/>
-
-</div>
-
-
-
----
-
-# 🧠 Current Focus
-
-```yaml
-Currently Learning:
-  - Spring Security
-  - Docker
-  - CI/CD Pipelines
-  - Cloud Deployment
-  - Microservices Architecture
-
-Currently Building:
-  - Secure REST APIs
-  - Authentication Systems
-  - Full Stack Applications
-  - Backend Services
-
-Professional Goals:
-  - Become a strong Backend Engineer
-  - Build production-ready applications
-  - Improve software architecture skills
-  - Contribute to impactful products
-```
-
----
-
-# 🏗️ Development Philosophy
-
-- Write clean and maintainable code
-- Build scalable backend systems
-- Focus on security and performance
-- Continuously improve architecture skills
-- Learn through real-world projects
-
----
-
-# 📌 Featured Technologies
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-111827?style=for-the-badge&logo=springboot&logoColor=6DB33F"/>
-<img src="https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=316192"/>
-<img src="https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=2496ED"/>
-<img src="https://img.shields.io/badge/JWT-111827?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032"/>
-
-</div>
-
-
----
-
-<div align="center">
-
-### ⚡ “Code. Build. Improve. Repeat.”
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+**¿Tenés una búsqueda junior de backend, Java o Python?** [Escribime](mailto:ssshernandezperez@gmail.com)
 
 </div>
