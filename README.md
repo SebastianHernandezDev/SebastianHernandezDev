@@ -68,6 +68,8 @@ flowchart LR
 - [ ] Esquemas y validación de datos
 - [ ] Docker completo
 
+[![Código](https://img.shields.io/badge/Código-24292f?style=flat-square&logo=github)](https://github.com/SebastianHernandezDev/ai-workflow-automation)
+
 ## Tecnologías
 
 | Área | Herramientas |
@@ -84,7 +86,7 @@ flowchart LR
 |---|---|---|
 | Ingeniería en Informática | Universidad de Buenos Aires (CBC) | En curso |
 | Bootcamp Full Stack Java | Generation Colombia | Sep 2025 |
-| Técnico en Sistemas | Formación vinculada al SENA | Dic 2022 |
+| Técnico en Sistemas | Formación vinculada al SENA | Nov 2022 |
 | Fundamentos de Programación, módulo 1 | Misión TIC 2022, MinTIC y Universidad Tecnológica de Pereira | Dic 2021 |
 
 **Idiomas:** español nativo, inglés A2 en mejora continua.
